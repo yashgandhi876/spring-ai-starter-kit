@@ -263,7 +263,7 @@ this kit plus:
   the AI provider, in chat, RAG and tool results. Or block such requests, and block terms you choose.
 
 It's Java source in a private GitHub repository: $129 per developer for unlimited projects and 12 months of
-updates, with a 14-day refund. This free kit stays MIT-licensed and keeps getting fixes.
+updates. All sales are final, except for a duplicate or mistaken charge, or where the law requires a refund. This free kit stays MIT-licensed and keeps getting fixes.
 
 ## Roadmap
 
