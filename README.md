@@ -262,8 +262,8 @@ this kit plus:
 - **Guardrails**: emails, phone numbers, cards, Aadhaar, PAN and IP addresses are masked before anything reaches
   the AI provider, in chat, RAG and tool results. Or block such requests, and block terms you choose.
 
-It's Java source in a private GitHub repository: $129 per developer for unlimited projects and 12 months of
-updates. All sales are final, except for a duplicate or mistaken charge, or where the law requires a refund. This free kit stays MIT-licensed and keeps getting fixes.
+It's Java source in a private GitHub repository for unlimited projects and 12 months of updates. Launch offer:
+$9.99 per developer (regular $20), or $75 for a team of 5. All sales are final, except for a duplicate or mistaken charge, or where the law requires a refund. This free kit stays MIT-licensed and keeps getting fixes.
 
 ## Roadmap
 
